@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Generated PDFs (optional - if you don't want test files uploaded)
+*.pdf
